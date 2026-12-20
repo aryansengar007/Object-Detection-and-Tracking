@@ -1,0 +1,37 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0c1a0e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+
+  <circle cx="1000" cy="40" r="190" fill="#22c55e" opacity=".08"/>
+  <circle cx="180" cy="240" r="170" fill="#16a34a" opacity=".10"/>
+
+  <path d="M0 185 Q300 110 600 185 T1200 150 V260 H0Z"
+        fill="url(#wave)" opacity=".35"/>
+  <path d="M0 220 Q300 150 600 210 T1200 180 V260 H0Z"
+        fill="#16a34a" opacity=".35"/>
+
+  <text x="600" y="112" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="49" font-weight="bold"
+        fill="#ffffff">
+    Object Detection &amp; Tracking
+  </text>
+
+  <text x="600" y="155" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="21" fill="#bbf7d0">
+    YOLOv8 + Deep SORT | Real-Time CV | Streamlit
+  </text>
+</svg>
