@@ -4,7 +4,7 @@
 <!--                   ANIMATED WAVE HEADER                         -->
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0c1a0e,80:14532d,100:16a34a&height=220&section=header&text=Object%20Detection%20%26%20Tracking&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=YOLOv8%20%2B%20Deep%20SORT%20%7C%20Real-Time%20CV%20%7C%20Streamlit&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Object Detection and Tracking Header"/>
+<img src="./assets/header.svg" width="100%" alt="Object Detection and Tracking Header"/>
 
 <!-- ╔══════════════════════════════════════════════════════════════╗ -->
 <!--                  ANIMATED TYPING TAGLINE                       -->
